@@ -20,12 +20,12 @@ Requirements:
 - Internet access for initial dataset acquisition and dependency installation
 - Expected runtime: hardware-dependent; the full analysis includes 140 classifier fits during feature reduction alone. Runtime approx 5 min. 
 # Step by Step Guide 
-Data loading and preprocessing --> Expression matrix and sample metadata
-Data Visualization --> Expression boxplots and PCA plot 
-Model training and feature reduction --> Cross-validation performance tables
-Feature reccurence analysis --> Selected probe-set IDs and selection frequency
-Final model evaluation --> Training and holdout testing metrics
-Biological investigation --> Selected feature expression comparisons 
+- Data loading and preprocessing --> Expression matrix and sample metadata
+- Data Visualization --> Expression boxplots and PCA plot 
+- Model training and feature reduction --> Cross-validation performance tables
+- Feature reccurence analysis --> Selected probe-set IDs and selection frequency
+- Final model evaluation --> Training and holdout testing metrics
+- Biological investigation --> Selected feature expression comparisons 
 ## Data access
 1. Access the GSE66957 dataset through NCBI GEO: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66957
 2. Download the Series Matrix File (GSE66957_series_matrix.txt.gz).
@@ -42,10 +42,10 @@ The small sample size, class imbalance, and lack of external validation limit th
 
 For reproducibility, a random state of 42 was used for dataset splitting, cross-validation, and random forest training. Feature selection and scaling were performed within classifier pipelines, and zero overlapping sample IDs were confirmed between development and holdout datasets.
 ## Project Structure
-README.md --> Project documentation 
-requirements.txt --> Python dependencies 
-01_OvarianCancerClassifier.ipynb --> Data prep, model training, feature selection, and evaluation
-figures/ --> The analysis figure outputs from code
+- README.md --> Project documentation 
+- requirements.txt --> Python dependencies 
+- 01_OvarianCancerClassifier.ipynb --> Data prep, model training, feature selection, and evaluation
+- figures/ --> The analysis figure outputs from code
 ## Author
 ALL -- UF, BME
 ## Dependencies 
