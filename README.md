@@ -49,11 +49,11 @@ For reproducibility, a random state of 42 was used for dataset splitting, cross-
 ## Author
 ALL -- UF, BME
 ## Dependencies 
-pandas 2.2.3
-NumPy 2.1.1
-Matplotlib 3.9.2
-scikit-learn 1.5.2
-Jupyter 1.1.1
-Notebook 7.2.2
-ipykernel 6.29.5
+- pandas 2.2.3
+- NumPy 2.1.1
+- Matplotlib 3.9.2
+- scikit-learn 1.5.2
+- Jupyter 1.1.1
+- Notebook 7.2.2
+- ipykernel 6.29.5
 All package versions are specified in requirements.txt.
