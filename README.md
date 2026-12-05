@@ -18,7 +18,7 @@ Requirements:
 - Standard CPU-based computer
 - No GPU acceleration required
 - Internet access for initial dataset acquisition and dependency installation
-- Expected runtime: hardware-dependent; the full analysis includes 140 classifier fits during feature reduction alone. Runtime approx 5 min. 
+- Expected runtime: <3 mins, latest: 2.71s
 # Step by Step Guide 
 - Data loading and preprocessing --> Expression matrix and sample metadata
 - Data Visualization --> Expression boxplots and PCA plot 
